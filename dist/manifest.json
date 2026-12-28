@@ -1,15 +1,21 @@
 {
   "id": "com.sxm.kern.starkeys.import",
-  "name": "星键 · 曲目导入",
-  "version": "1.1.0",
-  "author": "蜃晞芒",
-  "description": "在本机将 MP3、WAV 或 FLAC 转为 Opus，生成四轨谱面并发送到星键。",
+  "name": "星键同步器",
+  "version": "0.1.0",
+  "author": "OrPudding, 蜃晞芒",
+  "description": "从歌曲里识别旋律，生成星键谱面，并通过 Kern 同步到手环",
   "website": "https://github.com/SXM081115",
   "entry": "star_keys_import.wasm",
   "icon": "icon.png",
-  "wasi_version": 2,
-  "api_level": 3,
-  "storage_dirs": false,
-  "permissions": ["device","interconnect","register_interconnect_recv","timer"],
-  "additional_files": ["OPUS-LICENSE.txt"]
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "canopusconnect.send",
+    "canopusconnect.listen"
+  ],
+  "additional_files": [
+    "OPUS-LICENSE.txt",
+    "WIT-LICENSE.txt"
+  ]
 }
