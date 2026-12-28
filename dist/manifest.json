@@ -13,8 +13,5 @@
     "device",
     "canopusconnect.send",
     "canopusconnect.listen"
-  ],
-  "additional_files": [
-    "OPUS-LICENSE.txt"
   ]
 }
