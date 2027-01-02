@@ -1,0 +1,4 @@
+dist/** -text
+index.txt text eol=lf
+README.md text eol=lf
+SHA256SUMS text eol=lf
